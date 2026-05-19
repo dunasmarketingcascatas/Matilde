@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", "Playfair Display", serif;
+  --font-display: "Playfair Display", serif;
+  
+  --color-ivory: #FDFCF8;
+  --color-beige-warm: #F5F2ED;
+  --color-gold: #D4AF37;
+}
+
+@layer base {
+  body {
+    @apply bg-ivory text-neutral-800 antialiased;
+    font-family: var(--font-serif);
+    scroll-behavior: smooth;
+  }
+}
+
+.paper-texture {
+  background-image: url('/src/assets/images/vintage_paper_texture_1779206068517.png');
+  background-size: cover;
+  background-blend-mode: color-burn;
+}
+
+.wax-seal-shadow {
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1), 
+              inset 0 2px 4px 0 rgb(255 255 255 / 0.3);
+}
+
+.clip-path-envelope-flap {
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+}
+
+.clip-path-envelope-bottom {
+  clip-path: polygon(0 100%, 100% 100%, 50% 0);
+}
+
+.clip-path-envelope-left {
+  clip-path: polygon(0 0, 50% 50%, 0 100%);
+}
+
+.clip-path-envelope-right {
+  clip-path: polygon(100% 0, 50% 50%, 100% 100%);
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
