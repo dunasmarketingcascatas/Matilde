@@ -1,14 +1,31 @@
+/* 
+======================================================================
+GUIA DE PERSONALIZAÇÃO DE DESIGN (FONTES E CORES)
+======================================================================
+1. FONTES:
+   - Para mudar as fontes, você pode alterar a linha de importação do 
+     Google Fonts (@import url(...)) abaixo com suas fontes desejadas.
+   - Depois, atualize os mapeamentos de `--font-sans` e `--font-serif` 
+     dentro do bloco `@theme`.
+
+2. CORES:
+   - Você pode trocar os tons luxuosos do convite apenas editando os 
+     valores hexadecimais abaixo (ex: `--color-ivory`, `--color-beige-warm`).
+======================================================================
+*/
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
+  /* Fontes elegantes e clássicas francesas/italianas */
   --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Cormorant Garamond", "Playfair Display", serif;
   --font-display: "Playfair Display", serif;
   
-  --color-ivory: #FDFCF8;
-  --color-beige-warm: #F5F2ED;
-  --color-gold: #D4AF37;
+  /* Cores luxuosas e quentes de papelaria tradicional */
+  --color-ivory: #FDFCF8;         /* Tom de fundo principal perolado */
+  --color-beige-warm: #F5F2ED;    /* Tom do envelope exterior */
+  --color-gold: #D4AF37;          /* Ouro envelhecido suave para detalhes */
 }
 
 @layer base {

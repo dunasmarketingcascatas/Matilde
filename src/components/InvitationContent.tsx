@@ -62,17 +62,47 @@ export function InvitationContent() {
         <div className="absolute inset-0 opacity-40 paper-texture -z-10" />
         
         <motion.div
-          initial={{ opacity: 0, scale: 1.1 }}
+          initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 2 }}
-          className="mb-8"
+          transition={{ duration: 1.8, ease: "easeOut" }}
+          className="mb-10 px-4"
         >
-          <img 
-            src="/src/assets/images/baptism_floral_illustration_1779206088305.png" 
-            alt="Floral Illustration" 
-            className="w-48 h-48 md:w-64 md:h-64 object-contain"
-            referrerPolicy="no-referrer"
-          />
+          {/* Presidential-style/Luxury Editorial Double-Border Portrait Frame */}
+          <div className="relative mx-auto w-64 h-80 md:w-72 md:h-96 bg-white p-3 shadow-2xl rounded-sm border border-neutral-200/40 hover:shadow-gold/10 transition-shadow duration-700">
+            {/* Inner Double Gilded Border */}
+            <div className="w-full h-full border-2 border-double border-gold/30 rounded-xs overflow-hidden flex flex-col justify-center items-center bg-ivory relative group">
+              {EVENT_INFO.mainPhotoUrl ? (
+                <img 
+                  src={EVENT_INFO.mainPhotoUrl} 
+                  alt="Matilde Fontoura Crespo" 
+                  className="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105"
+                  referrerPolicy="no-referrer"
+                />
+              ) : (
+                <div className="w-full h-full p-4 flex flex-col items-center justify-between bg-beige-warm/30 relative">
+                  {/* Watercolor backdrop */}
+                  <img 
+                    src="/src/assets/images/baptism_floral_illustration_1779206088305.png" 
+                    alt="Floral Background Placeholder" 
+                    className="absolute inset-0 w-full h-full object-contain opacity-75 p-6"
+                    referrerPolicy="no-referrer"
+                  />
+                  
+                  {/* Delicate Placeholder Frame Decoration */}
+                  <div className="absolute inset-2 border border-dashed border-gold/20" />
+                  
+                  <div className="z-10 mt-auto mb-4 text-center">
+                    <span className="block text-[9px] uppercase tracking-[0.3em] text-gold font-sans font-bold mb-1">
+                      Espaço para Foto
+                    </span>
+                    <span className="block text-xs italic text-neutral-500 font-serif">
+                      (Insira o link em constants.ts)
+                    </span>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
         </motion.div>
 
         <motion.div

@@ -1,9 +1,18 @@
 export const EVENT_INFO = {
+  // ==========================================
+  // INFORMAÇÕES DO EVENTO (EDITÁVEIS)
+  // ==========================================
   name: "Matilde Fontoura Crespo",
   date: new Date("2026-09-03T11:00:00"),
   dateDisplay: "3 de Setembro de 2026",
   dayOfWeek: "Quinta-feira",
   time: "11:00",
+
+  // URL da Foto de Capa (Matilde). 
+  // Pode colocar o link de uma foto real aqui. Se deixar vazio (""), 
+  // o sistema exibirá uma moldura elegante vintage de ilustração aquarela perolada.
+  mainPhotoUrl: "", 
+
   ceremony: {
     name: "Igreja da Afurada",
     address: "R. da Igreja 11, 4400-410 Vila Nova de Gaia",
@@ -17,7 +26,9 @@ export const EVENT_INFO = {
     image: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=800",
   },
   whatsapp: {
-    number: "351912345678", // Editable
+    // Número do WhatsApp com o DDI (Exemplo: 351 para Portugal + número)
+    number: "351912345678", 
+    // Mensagem automática enviada pelo convidado
     message: "Olá! Gostaria de confirmar a minha presença no batismo da Matilde. Somos [Número] pessoas.",
   },
   menu: {
@@ -26,3 +37,4 @@ export const EVENT_INFO = {
     dessert: ["Mesa de Doces Tradicionais", "Frutas Laminadas", "Bolo de Batismo"],
   }
 };
+
